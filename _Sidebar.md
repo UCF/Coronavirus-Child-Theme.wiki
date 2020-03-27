@@ -1,6 +1,4 @@
-{{Modify this list as necessary for your wiki!}}
-
-# Overview
+**Overview**
 
 [[Home]]
 
@@ -9,8 +7,3 @@
 [[Plugin Extensions and Overrides]]
 
 [[Templates]]
-
-
-# For Developers
-
-[[Actions and Filters]]
