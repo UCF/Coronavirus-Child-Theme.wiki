@@ -15,13 +15,16 @@ While this theme should work against any server running the [minimum requirement
 These plugins *must* be activated for the theme to function properly.
 
 - [Advanced Custom Fields PRO](https://www.advancedcustomfields.com/)
+- [Advanced Custom Fields: Font Awesome](https://wordpress.org/plugins/advanced-custom-fields-font-awesome/)
 
 ### Supported Plugins
 The plugins listed below are extended upon in this theme--this may include custom layouts for feeds, style modifications, etc.  These plugins are not technically required on sites running this theme, and shouldn't be activated on sites that don't require their features.  A plugin does not have to be listed here to be compatible with this theme.
 
 For more information on how these plugins are extended in this theme, please see our [[Plugin Extensions and Overrides docs|Plugin Extensions and Overrides]].
 
-TODO
+- Athena Shortcodes
+- Yoast SEO
+- UCF FAQ CPT
 
 -----
 
@@ -62,6 +65,8 @@ That's it! Now you're ready to start adding content.
 After [installing this theme](#installation-instructions), you should perform the following configuration steps:
 
 * [Download this theme's ACF config file](https://github.com/UCF/Coronavirus-Child-Theme/blob/master/dev/acf-export.json), and import field groups using the ACF importer under Custom Fields > Tools.  **Do not import the UCF WordPress Theme's ACF config.**
-* Create and set a static front page under Settings > Reading.
-* TODO footer menu instructions?
+* Create and set a static front page under Settings > Reading.  This theme also supports a blogroll page ("posts page").
+* Create a new menu and assign it to the "Home Icon Menu" location.  This menu should then be further customized to assign an icon per menu item.
+* If Yoast SEO is activated: configure breadcrumb settings as necessary under SEO > Search Appearance > Breadcrumbs.
+* Set a home breadcrumb title and default header background images in the Customizer, under "Headers".
 * If you plan on using [premium webfonts using Cloud.Typography](https://ucf.github.io/Athena-Framework/getting-started/download-install/#webfont-configuration), ensure that webfonts have been properly configured to a Cloud.Typography CSS Key that [allows access to your environment](https://dashboard.typography.com/user-guide/managing-domains). A Cloud.Typography CSS Key URL can be added via the WordPress Customizer (Appearance > Customize > Web Fonts).
